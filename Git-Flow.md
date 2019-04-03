@@ -1,3 +1,11 @@
+1: Developers create a brach for every task. 
+2: Before pushing codes to this branch, they need to check their codes by static analysis.
+3: After they test, they can push this branch to a remote repository and make a "Merge Request".
+4: Leaders review codes and merge it to a suitable branch, most cases it's "develop".
+5: Leaders merge "develop" codes to "master" for released codes.
+
+We will get many small branches for this operation, so you can delete those branches after merged with PL's directions.
+
 # Git 命名規則 / Git Naming Rule
 
 <!-- TOC depthFrom:2 -->
